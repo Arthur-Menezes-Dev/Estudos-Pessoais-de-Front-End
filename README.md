@@ -6,33 +6,34 @@ Anotações pessoais de estudo sobre **HTML5** e **CSS3**, cobrindo estruturaç�
 
 ## 📑 Índice
 
-- **Parte 1: HTML5**
-  1. [Meta Tags e Configurações Básicas](#1-meta-tags-e-configurações-básicas)
-  2. [Formatação de Texto e Citações](#2-formatação-de-texto-e-citações)
-  3. [Links e Listas](#3-links-e-listas)
-  4. [HTML Semântico e Estruturação](#4-html-semântico-e-estruturação)
-  5. [Mídias e Iframes](#5-mídias-e-iframes)
-  6. [Formulários HTML](#6-formulários-html-form)
-  7. [Tabelas em HTML](#7-tabelas-em-html-table)
-  8. [Imagens e Mapas de Imagem](#8-imagens-e-mapas-de-imagem-img-e-map)
-- **Parte 2: CSS3**
-  9. [Formas de Inserir CSS no HTML](#9-formas-de-inserir-css-no-html)
-  10. [Seletores, Classes e Agrupamento](#10-seletores-classes-e-agrupamento)
-  11. [Cores e Background](#11-cores-e-background)
-  12. [Box Model: Bordas, Margens e Espaçamento Interno](#12-box-model-bordas-margens-e-espaçamento-interno)
-  13. [Largura, Altura e Responsividade de Caixa](#13-largura-altura-e-responsividade-de-caixa)
-  14. [Propriedades de Texto e Fontes](#14-propriedades-de-texto-e-fontes)
-  15. [Estilização de Links e Cursor](#15-estilização-de-links-e-cursor)
-  16. [Propriedade Display e Visibilidade](#16-propriedade-display-e-visibilidade)
-  17. [Posicionamento (Position)](#17-posicionamento-position)
-  18. [Controle de Transbordamento (Overflow)](#18-controle-de-transbordamento-overflow)
-  19. [Flutuação (Float) e Opacidade](#19-flutuação-float-e-opacidade)
-  20. [Especificidade e Prioridade no CSS](#20-especificidade-e-prioridade-no-css)
-  21. [Gradientes e Sombras](#21-gradientes-e-sombras)
-  22. [Responsividade com Media Queries](#22-responsividade-com-media-queries-media)
-  23. [CSS Flexbox](#23-css-flexbox)
-  24. [CSS Grid Layout](#24-css-grid-layout-display-grid)
-  25. [Importando Arquivos CSS e Boas Práticas](#25-importando-arquivos-css-e-boas-práticas)
+### Parte 1: HTML5
+- [1. Meta Tags e Configurações Básicas](#1-meta-tags-e-configurações-básicas)
+- [2. Formatação de Texto e Citações](#2-formatação-de-texto-e-citações)
+- [3. Links e Listas](#3-links-e-listas)
+- [4. HTML Semântico e Estruturação](#4-html-semântico-e-estruturação)
+- [5. Mídias e Iframes](#5-mídias-e-iframes)
+- [6. Formulários HTML](#6-formulários-html-form)
+- [7. Tabelas em HTML](#7-tabelas-em-html-table)
+- [8. Imagens e Mapas de Imagem](#8-imagens-e-mapas-de-imagem-img-e-map)
+
+### Parte 2: CSS3
+- [9. Formas de Inserir CSS no HTML](#9-formas-de-inserir-css-no-html)
+- [10. Seletores, Classes e Agrupamento](#10-seletores-classes-e-agrupamento)
+- [11. Cores e Background](#11-cores-e-background)
+- [12. Box Model: Bordas, Margens e Espaçamento Interno](#12-box-model-bordas-margens-e-espaçamento-interno)
+- [13. Largura, Altura e Responsividade de Caixa](#13-largura-altura-e-responsividade-de-caixa)
+- [14. Propriedades de Texto e Fontes](#14-propriedades-de-texto-e-fontes)
+- [15. Estilização de Links e Cursor](#15-estilização-de-links-e-cursor)
+- [16. Propriedade Display e Visibilidade](#16-propriedade-display-e-visibilidade)
+- [17. Posicionamento (Position)](#17-posicionamento-position)
+- [18. Controle de Transbordamento (Overflow)](#18-controle-de-transbordamento-overflow)
+- [19. Flutuação (Float) e Opacidade](#19-flutuação-float-e-opacidade)
+- [20. Especificidade e Prioridade no CSS](#20-especificidade-e-prioridade-no-css)
+- [21. Gradientes e Sombras](#21-gradientes-e-sombras)
+- [22. Responsividade com Media Queries](#22-responsividade-com-media-queries-media)
+- [23. CSS Flexbox](#23-css-flexbox)
+- [24. CSS Grid Layout](#24-css-grid-layout-display-grid)
+- [25. Importando Arquivos CSS e Boas Práticas](#25-importando-arquivos-css-e-boas-práticas)
 
 ---
 
